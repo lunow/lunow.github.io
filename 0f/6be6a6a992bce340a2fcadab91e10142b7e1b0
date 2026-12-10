@@ -1,0 +1,379 @@
+.github/workflows/deploy.yml
+  s_398ccea845c9e4::t_6558b32cb7643b 1-48
+.gitignore
+  s_398ccea845c9e4::t_818df612fac47d 1-3
+CLAUDE.md
+  s_398ccea845c9e4::t_a67a130a0057a6 1,3,5-8,10,12,14-21,23-28,30,32,34,36,38-40,42,44-45
+README.md
+  s_398ccea845c9e4::t_952d29732d2d93 1,3,5-6,8
+astro.config.mjs
+  s_398ccea845c9e4::t_a6ebed98d6d0e5 1-32,35-48
+drafts/2014-08-08-eine-struktur-fuer-grosse-angularjs-projekte.md
+  s_398ccea845c9e4::t_686a9d9f610582 4-5
+drafts/2015-09-12-die-einfachste-moeglichkeit-eine-angularjs-applikation-zu-schuetzen.md
+  s_398ccea845c9e4::t_f2415b39d133fe 4
+drafts/2021-01-26-notion-timetracking.md
+  s_398ccea845c9e4::t_719b59bf13c01c 4-5
+drafts/2021-06-16_das_einzige_was_ich_ueber_nuxt_wissen_will_schnell.md
+  s_398ccea845c9e4::t_4c1de8320bfbdc 4-5
+package-lock.json
+  s_398ccea845c9e4::t_36422d4106c42d 1-4325
+package.json
+  s_398ccea845c9e4::t_e451ada4daaac7 2,4-13,15-19
+public/robots.txt
+  s_398ccea845c9e4::t_3ad1541b77a1e8 1-4
+scripts/check.mjs
+  s_398ccea845c9e4::t_ebc5a82e9fcf12 1-30
+scripts/legacy-urls.txt
+  s_398ccea845c9e4::t_177802907f3e57 1-148
+src/components/About.astro
+  s_398ccea845c9e4::t_50fc647f438f5c 1-5,7-8
+src/components/Paul.astro
+  s_398ccea845c9e4::t_375295f55889a4 1-7
+src/components/Podcast.astro
+  s_398ccea845c9e4::t_dded39c17b976d 2-5,7-10
+src/components/PostList.astro
+  s_398ccea845c9e4::t_74c33a3876fe41 1-7,9-60
+src/content.config.ts
+  s_398ccea845c9e4::t_968dd31684c04a 1-26
+src/content/posts/2008-04-03-mehr-klickflache.md
+  s_398ccea845c9e4::t_4c17ec82332801 2-4,8-9,11-17,19,21-23,25,27-29,31-32
+src/content/posts/2008-04-08-unterschiedliche-seitenlayouts.md
+  s_398ccea845c9e4::t_af3e8c5628ef05 2-3,7-19,21,23-27,29-33,35
+src/content/posts/2008-04-09-gleichhohe-div-container-mit-css.md
+  s_398ccea845c9e4::t_26ded3c5d471ea 2-4,8-9,11-17,19,21-30,32,34
+src/content/posts/2008-04-09-mein-block.md
+  s_398ccea845c9e4::t_6b11581cbd54dc 2-4,8-12
+src/content/posts/2008-04-10-riesige-datenbanken-rumschieben.md
+  s_398ccea845c9e4::t_7576aa3558e3b6 2-3,7-8,10-15
+src/content/posts/2008-04-11-schlankes-css-mit-csstidy.md
+  s_398ccea845c9e4::t_9de56ca29e2430 2-3,7-8,10-11,13
+src/content/posts/2008-04-11-typoscript-mit-coda-schreiben.md
+  s_398ccea845c9e4::t_f688cb4bad8021 2-4,8,10-11,15-17,22
+src/content/posts/2008-04-15-regulare-ausdrucke-uberprufen.md
+  s_398ccea845c9e4::t_f9aa4ab1140638 2-3,7-8
+src/content/posts/2008-04-22-mein-jquery-plugin-clickbox.md
+  s_398ccea845c9e4::t_a13fb98e58c37f 2-4,8,10,12-16,18-19,21-25,27,29,31,33-37,39,41-43,45,47,49,51,53-57,59,61-70,72,74,77,79
+src/content/posts/2008-04-25-schneller-schreiben.md
+  s_398ccea845c9e4::t_675572f20edd0b 2-3,7-9,11
+src/content/posts/2008-05-06-jquery-ui-die-letzte-beta.md
+  s_398ccea845c9e4::t_d59f8fa18680f5 2-4,8-11
+src/content/posts/2008-05-07-aus-dem-feedreader.md
+  s_398ccea845c9e4::t_45ab783fdc3036 2-4,8,10-11,14-17,19,23,25,31,37,39,47,51,53,59,63
+src/content/posts/2008-05-14-spamschutz-ohne-kompromisse.md
+  s_398ccea845c9e4::t_df124f98fba870 2-4,8-45,47-49,51-52,54-55,57-58,60-64,66-67,69-109
+src/content/posts/2008-06-08-lead-user.md
+  s_398ccea845c9e4::t_587fb8b1ce785c 2-3,7-9
+src/content/posts/2008-06-09-die-intelligentesten-browser.md
+  s_398ccea845c9e4::t_5f980b675369c5 2-3,7-8
+src/content/posts/2008-06-23-relaunch-hausinvest.md
+  s_398ccea845c9e4::t_039c43e51a3fce 2-3,7-9
+src/content/posts/2008-06-30-save-the-webdevelopers.md
+  s_398ccea845c9e4::t_d1c2f1a9251dc5 3,7-9
+src/content/posts/2008-07-04-einfache-druckfunktion-fur-typo3.md
+  s_398ccea845c9e4::t_04165674ab9741 2-4,8-29,31-62
+src/content/posts/2008-07-09-pauls-blog-ist-schoner-geworden.md
+  s_398ccea845c9e4::t_a99391d062e5d0 2-3,7-13
+src/content/posts/2008-07-09-wordpress-plugin-spamkill.md
+  s_398ccea845c9e4::t_731f09f9e33ea9 3-4,8-9,11-18,21-22,24-25,27-29,31-32,34-45,47,49-51,53,55-56,58-62,65,67-70
+src/content/posts/2008-07-11-einfacher-sprachumschalter-fur-typo3.md
+  s_398ccea845c9e4::t_2a7453ce4eff60 2-4,8-10,12-29,31,33-38,40-42
+src/content/posts/2008-07-14-neue-woche-neues-telefon.md
+  s_398ccea845c9e4::t_0bc17a3047618a 2-3,7-14
+src/content/posts/2008-07-18-jquery-plugin-avoid-widows.md
+  s_398ccea845c9e4::t_526c9f4279bed1 3-4,8-9,11-15,17-18
+src/content/posts/2008-07-21-avoid-widows-update.md
+  s_398ccea845c9e4::t_319e81c99f4853 3,7-9
+src/content/posts/2008-07-28-aus-der-mitte-entspringt-ein-rte.md
+  s_398ccea845c9e4::t_0f8cd607402157 2-4,8-10,12-14,16,18-23,25,27-28,30-32,34-35,37-39,41-43
+src/content/posts/2008-08-07-der-einfachste-blindtextgenerator.md
+  s_398ccea845c9e4::t_fb5fe41c0496a4 2-4,8-13,15-20,22-23
+src/content/posts/2008-08-08-cakephp-und-die-pfade-in-css-dateien.md
+  s_398ccea845c9e4::t_aa0c03c75bf2a6 2-4,8-11,13-15,17
+src/content/posts/2008-08-09-schoner-lokal-entwickeln.md
+  s_398ccea845c9e4::t_5aae24ece07dfc 2-4,8-47
+src/content/posts/2008-08-16-typo3-extension-kiwi-slider.md
+  s_398ccea845c9e4::t_6b55cd029b76cb 3-4,9,11-12,14-16,18-20,22,24-29,31,33-34
+src/content/posts/2008-08-19-interessante-jquery-erkenntnisse.md
+  s_398ccea845c9e4::t_c71620db66b15b 2-4,8,10-12,14,16-18,20,22-24,26,28-30,32-33,35-37,39,41-43,45,47-49,51-52
+src/content/posts/2008-08-28-jsonp-und-das-cross-server-scripting.md
+  s_398ccea845c9e4::t_a3ac3b46ceb6e4 2-4,8-35
+src/content/posts/2008-08-29-sonderzeichen-in-mysql-datenbank-ersetzen.md
+  s_398ccea845c9e4::t_b104503d029b05 2-4,13
+src/content/posts/2008-09-05-coda-syntax-highlighting-fur-typoscript.md
+  s_398ccea845c9e4::t_f099a1d00b479d 2-4,8-9,11-13,15,17-18,20-24,26,28-30,32-33
+src/content/posts/2008-09-08-nichts-geht-mehr-ohne-firebug.md
+  s_398ccea845c9e4::t_382de87b02ebb5 2-3,7-9
+src/content/posts/2008-09-09-besser-php-programmieren-mit-filtern.md
+  s_398ccea845c9e4::t_797c9e4fad31ec 2-4,8-9,11-15,17,19-20,22-27,29,31-32,34-38,40,42-43,45-47,49,51-53,55,57-58
+src/content/posts/2008-09-09-typo3-extension-kiwi-slider2.md
+  s_398ccea845c9e4::t_695cb4664a8bc5 2-4,8,10-14,16-17,19-23,25-26,28-32,34-35
+src/content/posts/2008-09-10-pdf-formulare-im-acrobat-besiegen.md
+  s_398ccea845c9e4::t_5704d2b3b9cc77 2-4,8-9,11-13,15,17-19,21,23-24,26-34,36-37,39-41,43-47,49-50,52-53
+src/content/posts/2008-09-18-itunes-8-ohne-pfeile-und-dann-spielen.md
+  s_398ccea845c9e4::t_870dbae8a8f426 2-3,7-8,10-12,14-15,17,19
+src/content/posts/2008-09-19-mit-jquery-einen-schatten-zaubern.md
+  s_398ccea845c9e4::t_1c6e906974e7eb 2-4,8-9,11-15,17-18,20-27,29-31,34
+src/content/posts/2008-09-25-processdatamap_postprocessfieldarray.md
+  s_398ccea845c9e4::t_9c03b19707e947 3-4,8,10-11,13-19,21-25,27-28,30-32,34,36-37
+src/content/posts/2008-09-30-offline-validieren-mit-validator-s.a.c..md
+  s_398ccea845c9e4::t_b3af08a6b2a50e 2-4,8-10
+src/content/posts/2008-10-21-meine-erste-webseite-teil-1.md
+  s_398ccea845c9e4::t_858aaddae00026 2-4,8-10,12,14-16,18-21,23-26,28-29,31-34,37-86,106-109,111-114
+src/content/posts/2008-10-27-meine-erste-webseite-teil-2.md
+  s_398ccea845c9e4::t_88d25f84defe3e 2-4,8-72,75-78,80-84,88-140
+src/content/posts/2008-10-28-besser-programmieren-beim-laufen.md
+  s_398ccea845c9e4::t_3afaccdf8dca02 2-4,8-9,11-13,15-17,19-21,23-26
+src/content/posts/2008-10-29-halloween-mit-jquery.md
+  s_398ccea845c9e4::t_d91c7c399b940e 2-4,8-9
+src/content/posts/2008-10-30-ein-automatisches-infofenster-mit-typo3-und-jquery.md
+  s_398ccea845c9e4::t_42dd510d4ea45c 2-4,8-18,20-21,23-25,27,29-34,36,39,41-50,52,54-55,57-68,70-71
+src/content/posts/2008-11-05-der-kiwi-slider-in-action.md
+  s_398ccea845c9e4::t_d125bd4a240836 2-3,7,11-12
+src/content/posts/2008-11-05-kiwi-slider.md
+  s_398ccea845c9e4::t_8957ac5b48a0aa 3,7-8
+src/content/posts/2008-11-07-meine-erste-webseite-teil-3.md
+  s_398ccea845c9e4::t_05723eb5103815 2-4,8,11-58,61-123,128-161
+src/content/posts/2008-11-08-tt_content-elemente-im-griff.md
+  s_398ccea845c9e4::t_1e993c3d99fe0c 2-4,8-53
+src/content/posts/2008-11-20-meine-erste-webseite-teil-4.md
+  s_398ccea845c9e4::t_7daad673049dc2 1-131
+src/content/posts/2008-11-27-lustiger-donnerstag.md
+  s_398ccea845c9e4::t_77c62111d00050 2-4,8-12,16-17,19-23
+src/content/posts/2008-11-28-verkettete-funktionen-und-checkboxen-mit-jquery.md
+  s_398ccea845c9e4::t_a27380373e5f43 2-4,8-113
+src/content/posts/2008-12-12-typo3-seiten-dynamisch-nachladen-mit-jquery.md
+  s_398ccea845c9e4::t_b12262fe6f55e1 2-4,8-150,152,154-159,161-162,164-165,167-245
+src/content/posts/2009-01-03-shortcode-api-von-wordpress-benutzen.md
+  s_398ccea845c9e4::t_9f9bff47f21434 2-4,8-9,11-19,21-23,25-30,32-34
+src/content/posts/2009-01-04-asynchrone-datenubertragung-zwischen-typo3-und-jquery.md
+  s_398ccea845c9e4::t_25b73357a5de8f 2-4,8-10,12-14,16-18,20-24,26,28-30,32,34,36-39,41,43-124,126-155
+src/content/posts/2009-01-05-einer-typo3-extension-datenbank-weitere-spalten-hinzufugen.md
+  s_398ccea845c9e4::t_0394450aa2db36 2-4,8,11,14,16-20,23,25-27,29,32-58
+src/content/posts/2009-01-08-php-snipplet-die-letzten-x-tage....md
+  s_398ccea845c9e4::t_d39c534feb66c7 2-4,6,9,11-16,18-19,21-27,29-30
+src/content/posts/2009-01-08-weg-mit-den-verdammten-anfuhrungszeichen-von-wordpress.md
+  s_398ccea845c9e4::t_3993f7e4392a6e 2-4,8,10-12,14-15
+src/content/posts/2009-01-14-jquery-version-1.3-ist-da.md
+  s_398ccea845c9e4::t_e16d5fe10975e0 1-6,8-10,12-14,16-17,19-20,22-24,26-28,30-35
+src/content/posts/2009-01-24-menu-tutorial-fur-jquery.md
+  s_398ccea845c9e4::t_8e4cd7b5ade614 1-127
+src/content/posts/2009-01-25-linktipp-am-sonntag.md
+  s_398ccea845c9e4::t_46120de73b8bea 2-4,8-9
+src/content/posts/2009-01-25-spass-mit-location.hash-und-jquery.md
+  s_398ccea845c9e4::t_075d3c63444056 2-4,8-9,11-16,18,20-38,40-41,43-52,54-57,59-63,65-70,72-91,99,101-113,115-117,119-120
+src/content/posts/2009-01-26-die-kiwi-macht-mode.md
+  s_398ccea845c9e4::t_dbdca7a2f73026 2-4,8-13,15-16
+src/content/posts/2009-01-27-modulo-verstehen-und-benutzen.md
+  s_398ccea845c9e4::t_a7f32c92a76454 2-4,8,19-29,31-43,45,56-73,75-77,79-81,83
+src/content/posts/2009-01-31-php-kurzschreibweisen.md
+  s_398ccea845c9e4::t_7b84a42369c623 2-4,8-9,11-13,15,17-19,21-22,24-29,31-32,34-42,44-45,47-49,51-53,55-62,64,66-68,70-71,73-74,76-80,82,84-88,90,92-96,98-100
+src/content/posts/2009-02-03-ultimative-typo3-sitemap-ohne-extension-aber-mit-jquery.md
+  s_398ccea845c9e4::t_d4efa5120cbbb6 2-4,8-9,11-27,29-34,36-43,45-46,48-49,51-56,58-62,64-85,87-97,99-113,115-125,127-128,130-133
+src/content/posts/2009-02-04-typo3-mit-geschutztem-bereich-aber-ohne-login.md
+  s_398ccea845c9e4::t_6dbeb018116ecc 2-4,8,10-17,19-21,23-26,28,30-33,35-36
+src/content/posts/2009-02-05-die-grosse-liste-der-e-payment-solutions.md
+  s_398ccea845c9e4::t_0d5170c2ab1cf0 2-4,8,10,12,15,24,28,30,32-33,40,42,44-45,47-48,50,52,54,57-58
+src/content/posts/2009-02-13-css-dateien-mit-jquery-nachladen.md
+  s_398ccea845c9e4::t_7f7085129cf104 2-4,8-9,11-12,15-19,21-22,24-25,27-29
+src/content/posts/2009-02-14-voneinander-abhangige-selectboxen-mit-jquery.md
+  s_398ccea845c9e4::t_41a733fc426378 2-4,8-9,11-26,28,30-32,36-41,43-45,47-51,53-57,59-63,65-66,68-69
+src/content/posts/2009-02-16-seiteninhalte-einer-seite-in-einem-marker-ausgeben.md
+  s_398ccea845c9e4::t_82048f2943334e 2-4,8-10,12-20,22-23
+src/content/posts/2009-02-20-jquery-ui-progressbar-und-php-verbinden.md
+  s_398ccea845c9e4::t_51b3c5955836cd 2-4,8-10,12-14,16-18,20-21,23-36,38-39,42,44-48,50,52-61,63-65,67-68,70-84,86-88,90-93
+src/content/posts/2009-02-25-automatisch-erkennen-wie-csv-dateien-aufgebaut-sind.md
+  s_398ccea845c9e4::t_e39ef780dcef10 2-4,8,10,13,15,17-19,21,23-30,32-56,60-67,69,71-74,76,78-83,85,87-90,92,94-97,99-100,102,104-105
+src/content/posts/2009-03-02-wordpress-benutzeranmeldung-im-frontend.md
+  s_398ccea845c9e4::t_84a279e261eb4d 2-4,8,10-16,18-19,21-34,36-39
+src/content/posts/2009-03-03-animierte-header-mit-typo3-und-jquery.md
+  s_398ccea845c9e4::t_444693e72f9baf 2-4,8-9,11-13,15,17-24,26-30,32-33,35-47,50-53,55,58,61-62,64-68,70,72-76,78,80-86,88,90-92
+src/content/posts/2009-03-17-cooles-templatesystem-fur-php.md
+  s_398ccea845c9e4::t_fdd6c988db562a 2-4,8-10,12-13,15-20,22,24-25,27-41,43-51,53-55,57,59-65,67,69-74,76,78-79,81-89,91-104,106-116
+src/content/posts/2009-03-31-layout-mit-100-prozent-hohe.md
+  s_398ccea845c9e4::t_d9e5500769b13a 2-4,8-45,47-49,51-55,58-60,63-70,73-76,79,82-83,85,87-89,91-94,96-102,104,106-110,112,114-116,118,120-122
+src/content/posts/2009-04-10-der-beste-native-twitter-client-fur-osx.md
+  s_398ccea845c9e4::t_218911ea0b979b 2-4,8-10,13-16,19-21,24-28,31-33,36-39,42-46,49-54,57-62,64-66,69,72,75,77
+src/content/posts/2009-04-11-mit-jquery-und-cakephp-voneinander-abhangige-selectboxen.md
+  s_398ccea845c9e4::t_29e05092e6748d 2-4,8-97,99-102,104,106-131,133,135-141,143,145-147,149,151-157,159,161-164
+src/content/posts/2009-04-17-mit-cakephp-in-30-minuten-tags-zu-einer-tabelle-hinzufugen.md
+  s_398ccea845c9e4::t_ff2f44cb8f671e 2-4,8-10,12-15,17-18,20-28,30-31,33-35,37-38,40-44,46,48-52,54,56-60,62-63,65-69,71,73-75,77,79-85,87-88,90-92,94,96-99,101,103-130,133-136
+src/content/posts/2009-05-06-das-komplette-html-eines-elements-mit-jquery-auslesen.md
+  s_398ccea845c9e4::t_3bdf19a9dd9411 2-4,8-10,12-14,16-18,20-22,24,26-32,34,36-38,40-42
+src/content/posts/2009-05-11-imap-postfacher-mit-cakephp-abfragen.md
+  s_398ccea845c9e4::t_7fa77c01c1d639 2-4,8-10,12-13,15-17,19,21-24,26-27,29-38,40,42-44,46,48-50,52,54-56,58,60-62,64-69,71-72,74-76,78-79,81-83,85-87
+src/content/posts/2009-05-25-mein-git-tutorial.md
+  s_398ccea845c9e4::t_e9e13c9375e517 2-4,8-14,16-38,40-41,43,45-46,48-51,53,55-57,59,61-63,65,67-69,71-73,75,77-79,81,83-86,88-89,91-93,95-96,98-100,102,104-105,107-109,111-112,114-116,118-119,121-124,127-138
+src/content/posts/2009-06-04-pdfs-erstellen-mit-typo3.md
+  s_398ccea845c9e4::t_eac1bebb280edd 2-4,9-32,34-38,42-64,66-67,69,71-73,75-77,79-85,87,89-145
+src/content/posts/2009-07-06-ein-typo3-menu-mit-php-erweitern.md
+  s_398ccea845c9e4::t_78cf1c4a56a466 2-4,8-83
+src/content/posts/2009-07-24-viele-elemente-dynamisch-aktualisieren.md
+  s_398ccea845c9e4::t_d354d3e47e95f8 1-6,8-9,11-15,17,19-20,22-24,26,28-45,47-50,52-68,70-74,77-81,84-88,92,94-95,97-99,101,103-107,109-114,116-131,133-148,151-198,200-201,203-216,218-219,222-241,243-253,255-258
+src/content/posts/2009-07-27-nette-erweiterung-fur-jedes-menu-mit-jquery.md
+  s_398ccea845c9e4::t_8a9afed718f8f4 2-4,8-9,11-35,37-38,41,43-47,49-50,52,54,56-57,59,61,63,65-69,71,73,75-76,78,80,82,84-87
+src/content/posts/2009-08-10-cakephp-habtm-mit-automatischer-vervollstandigung.md
+  s_398ccea845c9e4::t_509a49d0b6305e 2-4,8-9,11-15,17-18,20-26,28-29,31-33,35,37-39,41,43-45,47,49-50,52-61,63-64,66,68-70,72,74-76,78,80-81,83-85,87,89-92,94,96-102,104-105,107-108,110-112,114,116-118
+src/content/posts/2009-08-31-ein-sauberes-testsystem-mit-git.md
+  s_398ccea845c9e4::t_1da588615eb26e 2-4,8-10,12-14,16-18,20,22-24,26,28-30,32-34,36-38,40-42,44-46,48-50,52-53,55-57,59,61-62,64-66,68,70-71,73-75,77,79-81,83,85-88
+src/content/posts/2009-09-03-select-boxes-dynamisch-verandern.md
+  s_398ccea845c9e4::t_854a17dc32e1b8 2-4,8-45,47-84,86-90,97,101-102,105-107
+src/content/posts/2009-09-23-entirehtml-2.0.md
+  s_398ccea845c9e4::t_910c06313f29ce 3-4,8-15,17,19-21,23,25-27,29,31-38,40,42-44,46-52,54-68,70-73
+src/content/posts/2009-09-30-typo3-seiten-und-tt_news-kategorien-synchron-halten.md
+  s_398ccea845c9e4::t_c33266a7fb393b 2-4,8-9,11-13,15,17-20,22-23,25-26,28-29,31-33,35-36,38-39,41-43,45-110
+src/content/posts/2009-10-11-einen-mini-blog-mit-typo3-realisieren.md
+  s_398ccea845c9e4::t_baa39c7e25f04a 2-4,9,11-12,14-23,25,27-30,32,34-35,37-39,50-52,54-56,58,60-65,67-69
+src/content/posts/2009-11-21-ajax-in-webapplikationen-mit-cakephp-und-jquery.md
+  s_398ccea845c9e4::t_585016cd3354cd 1-32,34-39,41-43,45-46,48-50,52-53,55-56,58-64,66-97,99-100,102-108
+src/content/posts/2009-12-04-typo3-klickvergrossern-durch-eine-jquery-lightbox-ersetzen.md
+  s_398ccea845c9e4::t_c827e09a0f2858 2-4,8-10,12-16,18-19,21-24,27-83
+src/content/posts/2009-12-08-mehrere-domains-in-einem-typo3-projekt-verwalten.md
+  s_398ccea845c9e4::t_c8be4ce47f909d 2-4,8-9,11-13,15-20,22-24,26-28,30,32-36,38-39,41-43,46-92
+src/content/posts/2009-12-17-auf-inhalte-aufmerksam-machen-kiwi-teaser.md
+  s_398ccea845c9e4::t_8a88cffd951f8f 2-4,8-10,12-13,16-17,19-20,22-24,26,28-30,32,34-36,38,40-42,44,46-48,50,52-54,56,58-60,62,64-66,68,70-72,74,76-78,80-81,83-85,87,90,92-99,106-118
+src/content/posts/2010-02-11-typo3-extension-kiwi-accordion-version-1.6.md
+  s_398ccea845c9e4::t_a670a443242cb2 3-4,8-11,13-15,17-22,24-28,30,32-33
+src/content/posts/2010-03-04-kiwi-teaser-version-1.1.0.md
+  s_398ccea845c9e4::t_a8ce41fdc6825e 3-4,8-9,11-17,19,21-22,24-32,34,36-38,40,42-43,45-47,49-52
+src/content/posts/2010-05-06-asynchron-inhalte-in-wordpress-nachladen.md
+  s_398ccea845c9e4::t_b9548d998165d9 2-4,9-10,12-19,21-22,24-28,30-31
+src/content/posts/2010-05-17-solide-grundlagen-fur-den-cakephp-view.md
+  s_398ccea845c9e4::t_6f6ba5bd59186d 2-4,8-42,44-45,47-108
+src/content/posts/2010-06-01-typo3-version-4.4-beta-3-screenshots.md
+  s_398ccea845c9e4::t_d8e1f36c73655e 3-4,8-14
+src/content/posts/2010-06-03-uberall-auf-die-benutzerdaten-zugreifen.md
+  s_398ccea845c9e4::t_60714695c3ab8a 2-4,8-9,11-15,17-37,39-44,46-52,54,56-57,59-62,64,66-70,72,74-76,78-79,81-84,86,88-89,91-95,97-99,101,103-105,107,109-112,114,116-121,124-126,128,130-132,134,136-137
+src/content/posts/2010-06-05-das-perfekte-zusammenspiel-zwischen-git-und-cakephp.md
+  s_398ccea845c9e4::t_b069d2ca89fc17 2-4,8-9,11-19,21,23-27,29,32,34-37,39,41-43,45,47-52,54,56-60,62,64-66,68-71,73-74,76-83,85,87-88,90-93,95,97-99,101,103-105
+src/content/posts/2010-09-17-mein-jquery-plugin-movinglabels.md
+  s_398ccea845c9e4::t_2d7a2d61dd540a 2-4,8-9,11-12,14-19,21,23-33,35,38,40-44,46,48-49,51-55,57,59-61,63,66-68,70,73-75,77,80-82,84,87-89,91,94-96,98,101-103,105,107-109
+src/content/posts/2010-10-02-wie-ein-entwickler-einen-wordpress-blog-aufsetzt.md
+  s_398ccea845c9e4::t_2d8eb321488711 2-4,8-10,13-72,74-75,77-79,81,83-86,88-91,93-94,96-98,100,102-104,106,108-111,113-116,118-122,124-184
+src/content/posts/2010-10-21-php-sortiert-arrays.md
+  s_398ccea845c9e4::t_339431d22598d6 2-4,8-49
+src/content/posts/2010-12-01-phpmyadmin-quick-access.md
+  s_398ccea845c9e4::t_a09198f3221845 3-4,9-28,30-35,37-39,41
+src/content/posts/2011-01-12-pauls-blog-ist-schoner-geworden-2.md
+  s_398ccea845c9e4::t_6b63e6972b8483 2-4,8-40,42-81,83-88,90-91,93,96,98-104,106,108-114,116,118-120
+src/content/posts/2011-01-17-die-eine-zeile-zum-jquery-tab.md
+  s_398ccea845c9e4::t_26c1b1af2da45f 2-4,8-20,22-173,175
+src/content/posts/2011-01-27-mobile-webseiten-mit-jquery-mobile-und-cakephp.md
+  s_398ccea845c9e4::t_d0db68045a37b8 2-4,8-9,11-15,17,19-23,25-36,38-79,81-178
+src/content/posts/2011-02-11-cakephp-expandable-behavior.md
+  s_398ccea845c9e4::t_07bd75692af064 3-4,8-142
+src/content/posts/2011-03-23-jquery-deferred-verstehen-und-bessere-scripte-schreiben.md
+  s_398ccea845c9e4::t_93aa7d857c566e 2-4,8-56
+src/content/posts/2011-10-10-seo-und-typo3.md
+  s_398ccea845c9e4::t_b00b0bcd3094e1 2-4,8-12,14-18,20,23-24,27,30-31,33-36,38-40,42-44,46,48-53,55-56,58-60
+src/content/posts/2011-11-28-die-wichtigsten-os-x-programme-fur-entwickler.md
+  s_398ccea845c9e4::t_56d8409b2eedd5 2-4,9,12-13,17,21,25,29,33,37,41,45,49,53,56-57,61-62,66,70,74,78,82,85-86,88-89
+src/content/posts/2011-12-07-schones-javascript-mit-callbacks.md
+  s_398ccea845c9e4::t_c726dccc315831 2-4,8-9,11-13,15,17-45,47-80,82-83,85,87-92,94-95,97-101,103,105-106,108-111,113-114,116,118-123,125,127-131,133-148
+src/content/posts/2012-02-07-facebook-vorschaubilder-und-typo3.md
+  s_398ccea845c9e4::t_b2e72cd00a6248 2-4,8,10,12-16,18,21,23,25,27-31,33,35-47,49-51,53,56,58,60
+src/content/posts/2012-06-23-hoch-oder-querformat-in-webapps-verbieten.md
+  s_398ccea845c9e4::t_5cfb8c4289e0aa 2-4,8-96
+src/content/posts/2012-07-22-leute-baut-apis.md
+  s_398ccea845c9e4::t_eee03c5c7ee3cd 2-4,8-255
+src/content/posts/2012-11-07-ein-einfacher-einstieg-in-modulares-javascript-mit-requirejs.md
+  s_398ccea845c9e4::t_d852ea4c70e6b1 2-4,8-323
+src/content/posts/2012-12-11-der-beste-editor-aller-zeiten-sublime-text-2.md
+  s_398ccea845c9e4::t_6cc25a02e62d29 2-4,8-185
+src/content/posts/2013-01-16-drei-absatze-zur-personlichen-organisation.md
+  s_398ccea845c9e4::t_4c62de3909bbeb 2-7,9,11-44,46,48,50-55,57,59,61,63-66,68,70,72,74,76-79,82,84,86,89,91,93-94,96,99,101,103,105,107-109,111,113,115,117-120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,155,157,159,161-164,166
+src/content/posts/2013-03-16-ein-einstieg-in-angularjs.md
+  s_398ccea845c9e4::t_f2a89d2fb75140 1-340
+src/content/posts/2013-04-28-die-killerapplikation-mit-node.js-socket.io-und-angularjs.md
+  s_398ccea845c9e4::t_6e0c98f731512b 1-539
+src/content/posts/2013-05-13-css-level-zwei.md
+  s_398ccea845c9e4::t_a49c652d5833c5 1-7,9-62,65-68,70-71,74-83,86-90,92-94,96-107,110-112,114-117,119-120,122,124,126,129-150,153,155-162,165-166,168-179,182-184,186-188,191,193,195,198,200,202,205,207,209-212,214-219,221,223-226,228-231,233-238,240-249,251,254,256,258,260-268,270,272,275,277,279,281
+src/content/posts/2013-07-24-das-zusammenspiel-von-directives-services-und-templates-in-angularjs.md
+  s_398ccea845c9e4::t_2d573577eb1f36 1-183
+src/content/posts/2013-09-12-prototypen-mit-angularjs-erstellen.md
+  s_398ccea845c9e4::t_eca7c9793e6c02 1-182
+src/content/posts/2014-01-20-raspberry-pi-ohne-monitor-tastatur-und-maus-in-betrieb-nehmen.md
+  s_398ccea845c9e4::t_7ed10792d77976 1-43
+src/content/posts/2014-02-04-jquery-plugins-und-angularjs.md
+  s_398ccea845c9e4::t_13dd57a66319fb 1-191
+src/content/posts/2014-08-08-angularjs-directives-richtig-nutzen.md
+  s_398ccea845c9e4::t_1af248bd737520 2-5,8,10,12,15,17,19-24,26-32,34-36,38,40-46,48,50,52,54-57,59-64,66,68-73,75,77-81,83,85,88,90,92-102,104-117,119,121-125,127,129,131-137,139,141-147,149,151-153,155,157-161,163,166,168,170-176,178,180,182-191,193,195,199,201,203-211,213,215-219,221,223-233,235,237,239-246,248-258,260,262,264,266,268-269,271-272,274,277,279,281,283,285,287-296,298,300,303,305,307
+src/content/posts/2014-08-28-angularjs-und-requirejs.md
+  s_398ccea845c9e4::t_d4fd134a38d827 1-106
+src/content/posts/2014-11-23-directiven-mit-dynamischen-templates-in-angularjs.md
+  s_398ccea845c9e4::t_d537c529b32b1a 2-5,8,10,12,15,17,19-26,28,30-32,34,37,39,41-46,48-50,52-53,55,57,60,62,64-66,68-71,73,75,77-78,80-108,110,112,114,116,118-119,121-127,129-130,132,134,136-138,140,142,144-153,155,157-159,161,163-165,167,170,172,174-179,181,183,185,187-189,191,193-199,201-217,220-222,224,226,229,231,233,235-244,246-256,258,260,262-267,269,272,274,276,278,280,282,284
+src/content/posts/2015-01-27-angular-ui-router-zum-laufen-kriegen.md
+  s_398ccea845c9e4::t_d16c96dbcaca0e 2-5,10,12,14-16,18,20-24,27,29,31-38,40-41,43,45-47,49,51-53,55,57-59,62,64,66-69,71-72,74,76,78,80,82-84,86-88,90,92-95,97,99-101,103,105,108,110,112-113,115-116,118,120-124,126-131,134-135,137,139-141,143,145,147,150,152,154,156-158,160,162,164-170,172,175,177,179-184,186,188-194,196,198,200-202,204,206-212,215,217,219,221,224,226,228-232
+src/content/posts/2015-07-15-kleine-helfer-mit-node-js.md
+  s_398ccea845c9e4::t_02c93df3bb4907 1-146
+src/content/posts/2015-11-15-pixelgenaue-design-umsetzung-mit-angularjs.md
+  s_398ccea845c9e4::t_a792a866346c62 2-5,8,10,12,14,17,19,21,23,26,28,30,32,35,37,42-64,66,68,70,72,74-86,88-113,115,117-119,121,123,125,130,132-135,137,139-141,143,149,151-153,155-158,160,162-166,168,170-173,175-177,179-182,184,187,189,191-197,199,201-203,205,207-210,212-216,218-219,221-227,229-235,237-239,241,243,245-248,250-251,253,255,257,259,261-262,264-266,268-270,272-282,285-297,299-308,311,313,315,318,320,322,324,327,329
+src/content/posts/2016-03-14-so-soll-ein-logger-aussehen.md
+  s_398ccea845c9e4::t_7c334ce28c182e 2-4,7,9,11,14,16,18-20,22-24,26,28-30,32,34-36,41,52,55,57,59,61-65,67-70,72-74,76,79,81,170,172,174-179,181,183-185,187-190,192,194-198,201,203,205,207
+src/content/posts/2016-12-23-boost-up-next-level-with-gulp-browser-sync-and-es6.md
+  s_398ccea845c9e4::t_ca319f28be8f98 4-5,30-32,36-38,42-48,55-68,72-75,77-78,87-104,115-116,118-126,135-141,144-147,150-152
+src/content/posts/2017-08-29-remind-your-team-with-slack-automatisation.md
+  s_398ccea845c9e4::t_07873f82b00d19 4-5,66
+src/content/posts/2017-09-23-open-corresponding-files-in-vscode.md
+  s_398ccea845c9e4::t_aa360e4313f588 4-5,44
+src/content/posts/2020-10-21-konzentriert-und-fit-im-home-office.md
+  s_398ccea845c9e4::t_25a991df4e768d 1-53
+src/content/posts/2020-10-28-datenbanken-in-notion.md
+  s_398ccea845c9e4::t_fe4cb25e199798 2-5,8,10,12,15,17,19,21,23,25,28,30,32,37,39,41,43,45,47,50,52,54,60,65,67,69,71,74,76,79,81,83,85,88,90,93,95,97,99,102,104,106,108,110,112,115,117,119,121,123,125,127,129
+src/content/posts/2020-11-21-killerapp-mit-nuxt-tailwind-und-matomo.md
+  s_398ccea845c9e4::t_c962cc4050f16d 1-212
+src/content/posts/2020-11-25-notion-datenbanken-verknüpfen.md
+  s_398ccea845c9e4::t_d96beb8438ad7b 1-6,8,10,12-105
+src/content/posts/2021-05-16-notion-api-und-google-docs-api.md
+  s_398ccea845c9e4::t_7495b0c650586e 2-5,8,10,12,17,19,23,69,71,73,75,80,99,102,104,107,109,111-115,117,120,122,140,143,145,147,149,177,180,182,184,186
+src/content/posts/2021-08-31-timetracking-mit-notion.md
+  s_398ccea845c9e4::t_3a2c95a6284119 1-6,8,10-11,13,15,18,20,22,24,26,28,31,33-49,52-53,55,57,59,61-62,65-66,68,70-75,78-79,81,83-88,91,93-94,97,100,102,104-105,108-126,128,130,132,134,136-156,160,162-168,170,173-191,194-199,201,204,206,208,210
+src/content/posts/2021-09-10-fokus.md
+  s_398ccea845c9e4::t_43140c93d9e2cb 1-52
+src/content/posts/2021-11-16-stuermische-zeiten-im-wasserglas.md
+  s_398ccea845c9e4::t_47f47e6618e6ba 2-5,8-9,11,14-15,17,20-22,24,27-28,30,32-33,35,40,42
+src/content/posts/2026-12-10-coding-harness.md
+  s_398ccea845c9e4::t_8a5efc1ddeaf7b 1-6,8,10,12,14,16,18,20,22,24,26,28
+src/layouts/Base.astro
+  s_398ccea845c9e4::t_a38dfeb7570a2a 1-94
+src/lib/posts.ts
+  s_398ccea845c9e4::t_c05a013c053b51 1-54
+src/lib/site.ts
+  s_398ccea845c9e4::t_bc212399993d93 1-15
+src/pages/404.astro
+  s_398ccea845c9e4::t_c7d3516a358cf3 1-12
+src/pages/[year]/[month]/[day]/[slug]/index.astro
+  s_398ccea845c9e4::t_20725a272f9ca3 1-4,6-25
+src/pages/[year]/[slug].astro
+  s_398ccea845c9e4::t_d8350c01c9e3b1 1-7,9-93,95-99
+src/pages/feed.xml.ts
+  s_398ccea845c9e4::t_d82f959ae86e7c 1-14
+src/pages/index.astro
+  s_398ccea845c9e4::t_5378acf7dbda7c 1-4
+src/pages/page/[n]/index.astro
+  s_398ccea845c9e4::t_fa1fd8c9639dcb 1-10
+src/pages/sitemap.xml.ts
+  s_398ccea845c9e4::t_57c54bf09403fd 1-10
+src/styles/bootstrap.css
+  s_398ccea845c9e4::t_0fed9fb590846c 1-4
+src/styles/extra.css
+  s_398ccea845c9e4::t_ce70398629e514 1-6,8-9,11-12,14-17,19-56
+src/styles/id.css
+  s_398ccea845c9e4::t_c58cea78abad7b 11,18,22,28,45,50,66,70,76,78,87,90,136,142,195,339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0f6be6a6a992bce340a2fcadab91e10142b7e1b0",
+  "prompts": {},
+  "sessions": {
+    "s_398ccea845c9e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "66ebe056-302e-4499-bdc5-27701d18b059",
+        "model": "unknown"
+      },
+      "human_author": "Paul Lunow <paul.lunow@ventionteams.com>"
+    }
+  }
+}
