@@ -1,0 +1,94 @@
+---
+import '../styles/bootstrap.css';
+import '../styles/id.css';
+import '../styles/extra.css';
+import type { ImageMetadata } from 'astro';
+import { getImage } from 'astro:assets';
+import tisch from '../assets/img/tisch.jpg';
+import About from '../components/About.astro';
+import Paul from '../components/Paul.astro';
+import Podcast from '../components/Podcast.astro';
+import { links, site } from '../lib/site';
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  ogImage?: string;
+  ogType?: string;
+  jsonLd?: object;
+  /** Picture behind the header. */
+  background?: ImageMetadata;
+  /** Fonts to preload, see public/fonts. */
+  fonts?: string[];
+}
+const { title, description, path, ogImage, ogType = 'website', jsonLd, background = tisch, fonts = [] } = Astro.props;
+const canonical = path && site.url + path;
+const short = description.length > 160 ? description.slice(0, 157).replace(/\s+\S*$/, '') + ' …' : description;
+const bg = await getImage({ src: background, format: 'avif', quality: 50, width: Math.min(1600, background.width), layout: 'none' });
+const bgSmall = await getImage({ src: background, format: 'avif', quality: 50, width: Math.min(1000, background.width), layout: 'none' });
+// Prefetch (not prerender: that would count Matomo page views nobody made).
+const speculation = { prefetch: [{ where: { href_matches: '/*' }, eagerness: 'moderate' }] };
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={short} />
+    {canonical ? <link rel="canonical" href={canonical} /> : <meta name="robots" content="noindex" />}
+    {fonts.map((f) => <link rel="preload" href={`/fonts/${f}.woff2`} as="font" type="font/woff2" crossorigin />)}
+    <link rel="preload" href={bg.src} as="image" type="image/avif" media="(min-width: 768px)" fetchpriority="high" />
+    <link rel="preload" href={bgSmall.src} as="image" type="image/avif" media="(max-width: 767px)" fetchpriority="high" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="alternate" type="application/rss+xml" title="Interaktionsdesigner RSS Feed" href="/feed.xml" />
+    <link rel="me" href={links.linkedin} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={short} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:locale" content="en_US" />
+    {canonical && <meta property="og:url" content={canonical} />}
+    {ogImage && <meta property="og:image" content={site.url + ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta name="google-site-verification" content="yoArAaSy5ixmfLKv87pV9PGHwm4TVpgDGl27jc2fgMU" />
+    {jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
+    <script type="speculationrules" is:inline set:html={JSON.stringify(speculation)} />
+  </head>
+  <body style={`--bg:url(${bg.src});--bg-small:url(${bgSmall.src})`}>
+    <a class="skip" href="#content">Skip to content</a>
+    <slot name="head" />
+    <main id="content"><slot /></main>
+    <footer class="container">
+      <div class="row footer">
+        <div class="col-md-4"><div class="podcast"><Podcast /></div></div>
+        <div class="col-md-4"><About /></div>
+        <div class="col-md-4"><Paul /></div>
+        <div class="col-md-12">
+          <hr />
+          <p><small>&copy; {new Date().getFullYear()} A blog by <a href={links.home} title="Paul Lunow" data-cta="footer">Paul Lunow</a></small></p>
+        </div>
+      </div>
+    </footer>
+    <script is:inline>
+      // Matomo, cookieless, loaded only after the page is done.
+      var _paq = (window._paq = window._paq || []);
+      if (location.hostname === 'www.interaktionsdesigner.de') {
+        _paq.push(['disableCookies'], ['trackPageView'], ['enableLinkTracking'],
+          ['setTrackerUrl', 'https://gdpr-conform-tracking.lun.io/matomo.php'], ['setSiteId', '3']);
+        addEventListener('load', function () {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://gdpr-conform-tracking.lun.io/matomo.js';
+          document.head.appendChild(s);
+        });
+        // Which placement sends people to paul-lunow.de, LinkedIn or the podcast?
+        addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('a[data-cta]');
+          if (a) _paq.push(['trackEvent', 'CTA', a.dataset.cta, a.href]);
+        });
+      }
+    </script>
+  </body>
+</html>

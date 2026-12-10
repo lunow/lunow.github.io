@@ -1,0 +1,10 @@
+---
+import PostList from '../../../components/PostList.astro';
+import { getPosts, PAGE_SIZE } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const total = Math.ceil((await getPosts()).length / PAGE_SIZE);
+  return Array.from({ length: total - 1 }, (_, i) => ({ params: { n: String(i + 2) } }));
+}
+---
+<PostList n={Number(Astro.params.n)} />

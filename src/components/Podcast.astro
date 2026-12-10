@@ -1,0 +1,11 @@
+---
+// Sidebar and footer box.
+import { Image } from 'astro:assets';
+import cover from '../assets/product-and-cake.png';
+import { links } from '../lib/site';
+---
+<h3>Product &amp; Cake</h3>
+<div class="podcast-box">
+  <a href={links.podcast} data-cta="podcast-box"><Image src={cover} alt="Product &amp; Cake podcast cover" width={100} height={100} densities={[1, 2]} layout="none" format="avif" /></a>
+  <p>My podcast with Ghonche Tavoosi. Honest talks about product, tech and AI. <a href={links.podcast} data-cta="podcast-box">Listen now</a>.</p>
+</div>

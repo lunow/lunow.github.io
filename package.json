@@ -1,0 +1,21 @@
+{
+  "name": "interaktionsdesigner",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "npm run build && node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@astrojs/markdown-satteri": "^0.4.10",
+    "@astrojs/rss": "^4.0.20",
+    "astro": "^7.4.14",
+    "lowlight": "^3.3.0",
+    "marked": "^18.4.1"
+  }
+}

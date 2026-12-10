@@ -1,0 +1,8 @@
+---
+import { getPosts } from '../lib/posts';
+import { links } from '../lib/site';
+const count = (await getPosts()).length;
+---
+<h3>Interaktionsdesigner</h3>
+<p>You will find <strong>{count} posts</strong> about <strong>getting teams ready for AI</strong> in this blog. Have fun browsing! Use <a href="https://www.google.com/search?q=site:interaktionsdesigner.de">Google</a> to search them quickly.</p>
+<p>Interaktionsdesigner is the blog of <a href={links.home} data-cta="about">Paul Lunow</a> about exciting web technologies, time management and running projects well.</p>

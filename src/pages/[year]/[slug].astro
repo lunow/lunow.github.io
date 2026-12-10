@@ -1,0 +1,99 @@
+---
+import { getImage, Image } from 'astro:assets';
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import cover from '../../assets/product-and-cake.png';
+import { getPosts, noWidow } from '../../lib/posts';
+import { links, site } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({
+    params: { year: post.year, slug: post.slug },
+    props: { post, related: posts.filter((p) => p !== post).slice(0, 10) },
+  }));
+}
+
+const { post, related } = Astro.props;
+const { Content, headings } = await render(post.entry);
+const og = post.image && (await getImage({ src: post.image, width: 1200, height: 630, fit: 'cover', format: 'jpg', layout: 'none' })).src;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  description: post.teaser,
+  datePublished: post.date.toISOString().slice(0, 10),
+  inLanguage: 'en',
+  mainEntityOfPage: site.url + post.url,
+  ...(og && { image: site.url + og }),
+  author: { '@type': 'Person', name: 'Paul Lunow', jobTitle: 'CTO', url: 'https://www.paul-lunow.de/', sameAs: [links.linkedin] },
+};
+---
+<Base title={`${post.title} • Interaktionsdesigner • Paul Lunow`} description={post.teaser} path={post.url} ogImage={og} ogType="article" jsonLd={jsonLd} background={post.image} fonts={['open-sans', 'open-sans-condensed-700']}>
+  <div slot="head" class="head single">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12"><div class="h1"><a class="logo" href="/">id <span>{post.year}</span></a></div></div>
+        <div class="col-md-9">
+          <h1 class="title-wrap"><span class="title">{noWidow(post.title)}</span></h1>
+          <Fragment set:html={post.abstractHtml} />
+        </div>
+      </div>
+    </div>
+    <div class="gradient"></div>
+  </div>
+  <div class="container main">
+    <div class="row post single stretch">
+      <article class="content col-md-9">
+        <p class="intro">A post by <a href={links.home} rel="author" data-cta="byline">Paul Lunow</a>, published {post.year} on <a href="/">Interaktionsdesigner.de</a>.</p>
+        <div class="podcast">
+          <a href={links.podcast} title="Product &amp; Cake - podcast by Paul Lunow" data-cta="podcast-post"><Image src={cover} alt="Product &amp; Cake podcast cover" width={78} height={78} densities={[1, 2]} layout="none" format="avif" loading="eager" /></a>
+          <p>What does it really take to build great tech products? In my podcast Product &amp; Cake, Ghonche Tavoosi and I talk to the people who do the work. Honest, no hype, no buzzwords. Subscribe on <a href={links.apple} data-cta="podcast-post">Apple Podcasts</a>, <a href={links.spotify} data-cta="podcast-post">Spotify</a> or visit <a href={links.podcast} data-cta="podcast-post">product-and-cake.com</a>.</p>
+        </div>
+        <Content />
+      </article>
+      <div class="col-md-3">
+        {headings.length > 0 && (
+          <nav class="toc visible-md visible-lg sidebar" aria-label="Contents">
+            <ul class="nav nav-pills nav-stacked">
+              {headings.map((h) => <li><a class={`list-group-item level-h${h.depth}`} href={`#${h.slug}`}>{h.text}</a></li>)}
+            </ul>
+          </nav>
+        )}
+      </div>
+    </div>
+    <div class="row post-footer">
+      <div class="col-md-12"><hr /></div>
+      <div class="col-md-8">
+        <h2>Your opinion</h2>
+        <p>Do we agree? Any questions left? <a href={links.linkedin} data-cta="opinion">Write me on LinkedIn</a> or visit me at <a href={links.home} data-cta="opinion" class="nowrap">paul-lunow.de</a>.</p>
+      </div>
+      <div class="col-md-4">
+        <h2>More posts</h2>
+        <div class="related posts">
+          {related.map((p) => <div class="row"><div class="post"><div class="col-md-10 title"><h3><a href={p.url}>{noWidow(p.title)}</a></h3></div></div></div>)}
+        </div>
+      </div>
+      <div class="col-md-12"><hr /></div>
+    </div>
+  </div>
+  {headings.length > 0 && (
+    <script is:inline>
+      // Highlights the current section in the table of contents.
+      (function () {
+        var links = [].slice.call(document.querySelectorAll('.toc a')), active, queued;
+        var targets = links.map(function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))); });
+        function update() {
+          queued = false;
+          var i = targets.length - 1;
+          while (i >= 0 && targets[i].getBoundingClientRect().top > 50) i--;
+          if (active !== links[i]) {
+            if (active) active.parentNode.className = '';
+            if ((active = links[i])) active.parentNode.className = 'active';
+          }
+        }
+        addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+      })();
+    </script>
+  )}
+</Base>

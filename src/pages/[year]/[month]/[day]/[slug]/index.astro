@@ -1,0 +1,25 @@
+---
+// Old WordPress URLs (redirect_from in a post's frontmatter).
+import { getPosts } from '../../../../../lib/posts';
+import { site } from '../../../../../lib/site';
+
+export async function getStaticPaths() {
+  return (await getPosts()).flatMap((post) => {
+    const from = post.entry.data.redirect_from;
+    if (!from) return [];
+    const [year, month, day, slug] = from.split('/').filter(Boolean);
+    return [{ params: { year, month, day, slug }, props: { url: post.url, title: post.title } }];
+  });
+}
+const { url, title } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+    <link rel="canonical" href={site.url + url} />
+    <meta http-equiv="refresh" content={`0; url=${url}`} />
+  </head>
+  <body><a href={url}>{title}</a></body>
+</html>

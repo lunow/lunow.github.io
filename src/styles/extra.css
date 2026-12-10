@@ -1,0 +1,56 @@
+/* What Google Fonts, highlight.js and the old scripts used to provide. */
+@font-face { font-family: 'Open Sans'; font-weight: 300 800; font-style: normal; font-display: swap; src: url('/fonts/open-sans.woff2') format('woff2'); }
+@font-face { font-family: 'Open Sans'; font-weight: 300; font-style: italic; font-display: swap; src: url('/fonts/open-sans-300-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Open Sans Condensed'; font-weight: 300; font-display: swap; src: url('/fonts/open-sans-condensed-300.woff2') format('woff2'); }
+@font-face { font-family: 'Open Sans Condensed'; font-weight: 700; font-display: swap; src: url('/fonts/open-sans-condensed-700.woff2') format('woff2'); }
+@font-face { font-family: 'Inconsolata'; font-weight: 400 700; font-display: swap; src: url('/fonts/inconsolata.woff2') format('woff2'); }
+
+.skip { position: absolute; left: -999em; z-index: 99; padding: 10px 20px; background: #fff; }
+.skip:focus { left: 0; top: 0; }
+
+.head { background-image: var(--bg); }
+@media (max-width: 767px) { .head { background-image: var(--bg-small); } }
+
+/* The whole teaser is clickable (was jquery.clickbox). */
+.posts .post { position: relative; }
+.posts .post .title :is(h2, h3) a::after { content: ''; position: absolute; inset: 0; }
+.posts .post .title p a { position: relative; z-index: 1; }
+
+/* Sidebar sticks to the top (was Bootstrap Affix). */
+@media (min-width: 992px) {
+  .stretch { display: flex; }
+  .sidebar { position: sticky; top: 20px; }
+  .sidebar.toc { top: 30px; }
+}
+
+/* Table of contents scrolls smoothly (was jquery.scrollTo). */
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.content :is(h1, h2, h3, h4, h5, h6) { scroll-margin-top: 40px; }
+
+img { height: auto; }
+.nowrap { white-space: nowrap; }
+.post.single .content img { max-width: 100%; height: auto; }
+.post.single pre code { display: block; padding: .5em; }
+.hljs-comment, .hljs-quote { color: #998; font-style: italic; }
+.hljs-keyword, .hljs-selector-tag, .hljs-subst { color: #333; font-weight: 700; }
+.hljs-number, .hljs-literal { color: #099; }
+.hljs-string, .hljs-doctag { color: #d14; }
+.hljs-title, .hljs-section, .hljs-selector-id { color: #900; font-weight: 700; }
+.language-javascript .hljs-title { font-weight: 400; }
+.hljs-title.class_, .hljs-type { color: #458; font-weight: 700; }
+.hljs-tag, .hljs-name, .hljs-tag .hljs-name, .hljs-attribute { color: #000080; font-weight: 400; }
+.hljs-attr, .hljs-variable, .hljs-template-variable, .hljs-selector-class { color: #008080; }
+.hljs-regexp { color: #009926; }
+.hljs-symbol, .hljs-bullet { color: #990073; }
+.hljs-built_in { color: #0086b3; }
+.hljs-meta { color: #999; font-weight: 700; }
+.language-javascript :is(.hljs-attr, .hljs-title.class_) { color: inherit; font-weight: inherit; }
+
+/* Podcast cover: as high as the text next to it. */
+.post.single .podcast img { width: 78px; height: 78px; margin-right: 13px; }
+.podcast-box { display: flex; gap: 10px; align-items: flex-start; }
+.podcast-box a:has(img) { flex: none; }
+.podcast-box img, .footer .podcast .podcast-box img { float: none; display: block; width: 80px; height: 80px; margin: 2px 0 0; padding: 0; }
+.linkedin { display: block; max-width: 263px; padding: 10px 20px; background: #c3262c; color: #fff; font-weight: 700; text-align: center; }
+.linkedin:hover, .linkedin:focus { background: #9a1e23; color: #fff; text-decoration: none; }
+@media (max-width: 480px) { .post.single .podcast img { float: left; } }

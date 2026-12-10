@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import About from './About.astro';
+import Paul from './Paul.astro';
+import Podcast from './Podcast.astro';
+import { formatDate, getPosts, noWidow, pageUrl, PAGE_SIZE } from '../lib/posts';
+import { links, site } from '../lib/site';
+
+const { n } = Astro.props as { n: number };
+const all = await getPosts();
+const total = Math.ceil(all.length / PAGE_SIZE);
+const posts = all.slice((n - 1) * PAGE_SIZE, n * PAGE_SIZE);
+const year = new Date().getFullYear();
+const jsonLd = n === 1 ? {
+  '@context': 'https://schema.org', '@type': 'Blog', name: site.name, url: site.url + '/', inLanguage: 'en',
+  author: { '@type': 'Person', name: 'Paul Lunow', url: 'https://www.paul-lunow.de/', sameAs: [links.linkedin] },
+} : undefined;
+---
+<Base title={`${n === 1 ? "Paul Lunow's Interaktionsdesigner" : `Page ${n}`} • Interaktionsdesigner • Paul Lunow`} description={site.description} path={pageUrl(n)} jsonLd={jsonLd} background={all[0].image} fonts={['open-sans', 'open-sans-condensed-300', 'open-sans-condensed-700']}>
+  <div slot="head" class="head">
+    <div class="container"><div class="row"><div class="col-xs-12">
+      <h1><a href="/" class="logo">id <span>{year}</span></a></h1>
+    </div></div></div>
+  </div>
+  <div class="container main">
+    <div class="row stretch">
+      <div class="posts col-md-9">
+        {posts.map((post) => (
+          <div class="post">
+            <div class="col-md-2 date">{formatDate(post.date)}</div>
+            <div class="col-md-10 title">
+              <h2 class="headline"><a href={post.url}>{noWidow(post.title)}</a></h2>
+              {post.abstractHtml ? <Fragment set:html={post.abstractHtml} /> : <p>{post.teaser}</p>}
+            </div>
+          </div>
+        ))}
+      </div>
+      <div class="col-md-3">
+        <div class="sidebar visible-md visible-lg">
+          <div class="box podcast"><Podcast /></div>
+          <div class="box"><About /></div>
+          <div class="box"><Paul /></div>
+          <div class="box"><hr /><p><small>&copy; {year} A blog by Paul Lunow</small></p></div>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-12">
+        <ul class="pagination">
+          {Array.from({ length: total }, (_, i) => i + 1).map((p) => (
+            p === n
+              ? <li class="active"><a href={pageUrl(p)} aria-current="page">{p}</a></li>
+              : <li><a href={pageUrl(p)}>{p}</a></li>
+          ))}
+        </ul>
+      </div>
+      <div class="col-md-12"><hr /></div>
+    </div>
+  </div>
+</Base>
