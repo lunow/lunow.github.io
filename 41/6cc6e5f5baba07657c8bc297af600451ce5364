@@ -1,0 +1,19 @@
+src/styles/extra.css
+  s_398ccea845c9e4::t_fcc2ab11e3d15e 56-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "416cc6e5f5baba07657c8bc297af600451ce5364",
+  "prompts": {},
+  "sessions": {
+    "s_398ccea845c9e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "66ebe056-302e-4499-bdc5-27701d18b059",
+        "model": "unknown"
+      },
+      "human_author": "Paul Lunow <paul.lunow@ventionteams.com>"
+    }
+  }
+}
