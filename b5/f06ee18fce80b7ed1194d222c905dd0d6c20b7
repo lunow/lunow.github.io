@@ -1,0 +1,27 @@
+src/components/Book.astro
+  s_398ccea845c9e4::t_abc7d84e9a6aba 1-11
+src/components/PostList.astro
+  s_398ccea845c9e4::t_7821b5467c2433 6,42
+src/layouts/Base.astro
+  s_398ccea845c9e4::t_465e8da7859cf4 11,66
+src/lib/site.ts
+  s_398ccea845c9e4::t_2a3c5e54806a82 12
+src/styles/extra.css
+  s_398ccea845c9e4::t_8459c85006105e 57-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b5f06ee18fce80b7ed1194d222c905dd0d6c20b7",
+  "prompts": {},
+  "sessions": {
+    "s_398ccea845c9e4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "66ebe056-302e-4499-bdc5-27701d18b059",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Paul Lunow <paul.lunow@ventionteams.com>"
+    }
+  }
+}
