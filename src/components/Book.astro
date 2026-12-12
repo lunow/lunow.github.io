@@ -1,0 +1,11 @@
+---
+// Sidebar box for Paul's novel.
+import { Image } from 'astro:assets';
+import cover from '../assets/riaru.jpg';
+import { links } from '../lib/site';
+---
+<h3>Riaru</h3>
+<div class="podcast-box">
+  <a href={links.book} data-cta="book-box"><Image src={cover} alt="Cover of the novel Riaru by Paul K. Lunow" width={80} densities={[1, 2]} layout="none" format="avif" class="book-cover" /></a>
+  <p>My debut novel: a cyber novel that takes you behind the scenes of tech companies. In German, as a book and an audiobook. <a href={links.book} data-cta="book-box">Read more</a>.</p>
+</div>

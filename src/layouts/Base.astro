@@ -8,6 +8,7 @@ import tisch from '../assets/img/tisch.jpg';
 import About from '../components/About.astro';
 import Paul from '../components/Paul.astro';
 import Podcast from '../components/Podcast.astro';
+import Book from '../components/Book.astro';
 import { links, site } from '../lib/site';
 
 interface Props {
@@ -62,7 +63,7 @@ const speculation = { prefetch: [{ where: { href_matches: '/*' }, eagerness: 'mo
     <main id="content"><slot /></main>
     <footer class="container">
       <div class="row footer">
-        <div class="col-md-4"><div class="podcast"><Podcast /></div></div>
+        <div class="col-md-4"><div class="podcast"><Podcast /></div><div class="book"><Book /></div></div>
         <div class="col-md-4"><About /></div>
         <div class="col-md-4"><Paul /></div>
         <div class="col-md-12">

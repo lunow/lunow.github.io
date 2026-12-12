@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import About from './About.astro';
 import Paul from './Paul.astro';
 import Podcast from './Podcast.astro';
+import Book from './Book.astro';
 import { formatDate, getPosts, noWidow, pageUrl, PAGE_SIZE } from '../lib/posts';
 import { links, site } from '../lib/site';
 
@@ -38,6 +39,7 @@ const jsonLd = n === 1 ? {
       <div class="col-md-3">
         <div class="sidebar visible-md visible-lg">
           <div class="box podcast"><Podcast /></div>
+          <div class="box"><Book /></div>
           <div class="box"><About /></div>
           <div class="box"><Paul /></div>
           <div class="box"><hr /><p><small>&copy; {year} A blog by Paul Lunow</small></p></div>

@@ -54,6 +54,9 @@ img { height: auto; }
 .linkedin { display: block; max-width: 263px; padding: 10px 20px; background: #c3262c; color: #fff; font-weight: 700; text-align: center; }
 .linkedin:hover, .linkedin:focus { background: #9a1e23; color: #fff; text-decoration: none; }
 
+/* Book cover keeps its portrait format. */
+.podcast-box img.book-cover { height: auto; aspect-ratio: 896 / 1264; }
+
 /* Tablets and phones: nothing may be wider than the screen. */
 @media (max-width: 991px) {
   .head.single h1.title-wrap { font-size: clamp(34px, 9vw, 84px); line-height: 1.05; }
