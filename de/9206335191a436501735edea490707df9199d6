@@ -1,0 +1,19 @@
+src/content/posts/2026-12-17-your-html-page-is-not-an-operating-system.md
+  s_4c73ba0f06d1ec::t_515f2f371a254d 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "de9206335191a436501735edea490707df9199d6",
+  "prompts": {},
+  "sessions": {
+    "s_4c73ba0f06d1ec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74bd30b9-471c-4116-8216-63bb8f9ba3c7",
+        "model": "unknown"
+      },
+      "human_author": "Paul Lunow <paul.lunow@ventionteams.com>"
+    }
+  }
+}
